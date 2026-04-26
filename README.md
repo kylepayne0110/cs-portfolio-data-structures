@@ -14,7 +14,7 @@ All three data structures use O(n) memory, but the hash table and tree require e
 
 Based on this analysis, the hash table was the best choice due to its efficiency.
 
-(See full analysis: :contentReference[oaicite:0]{index=0})
+[View full analysis](./Project%201%20Evaluation.docx)
 
 ## Project Two: Course Sorting Program
 This project implements a C++ program that:
@@ -34,10 +34,10 @@ The goal was to store, organize, and retrieve course data efficiently while vali
 I compared different data structures based on runtime and memory usage. This helped me choose the best structure for the program. Understanding data structures is important because it directly impacts performance and scalability.
 
 ### How did you overcome challenges?
-The main challenge was understanding how each data structure affects runtime. Breaking the problem into steps and analyzing each operation helped simplify the process. Testing and debugging also helped ensure the program worked correctly.
+The main challenge was understanding how each data structure affects runtime. Breaking the problem into smaller steps and analyzing each operation made the problem easier to understand. Testing and debugging also helped ensure the program worked correctly.
 
 ### How did this improve your software design approach?
-This project made me focus more on choosing the right data structure before writing code. It showed that design decisions early on can make a big difference in performance.
+This project made me focus more on choosing the right data structure before writing code. It showed that early design decisions can have a major impact on performance.
 
 ### How did this improve your coding practices?
 I improved how I write structured and readable code. I also focused on making the program easier to maintain by organizing functions clearly and keeping logic simple.
